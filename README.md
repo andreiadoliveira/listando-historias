@@ -1,4 +1,4 @@
-# 📚🎬 Listando Histórias — BiblioDeka & FilmoDeka
+# 📚🎬 Listando Histórias
 
 Caderno digital de curadoria literária, audiovisual e acompanhamento de consumo cultural desenvolvido em **PHP 8+**, **MySQL** e **Tailwind CSS**, com arquitetura enxuta em arquivo único (`index.php`), área pública de visualização e painel administrativo protegido por senha.
 
